@@ -26,7 +26,11 @@ Conducted outdoor flight tests to evaluate trajectory tracking and formation sta
 
 
 
-Uploading Formation_Flight.mp4…
+
+
+https://github.com/user-attachments/assets/af34016e-097f-48af-98c6-dee53989966d
+
+
 
 
 
