@@ -24,7 +24,11 @@ Conducted outdoor flight tests to evaluate trajectory tracking and formation sta
 
 
 
-https://github.com/user-attachments/assets/1de8d8b0-2c21-4385-92cf-a2ae605f2437
+
+
+Uploading Formation_Flight.mp4…
+
+
 
 
 
@@ -34,10 +38,11 @@ Evaluated a Control Barrier Function–Quadratic Programming (CBF-QP) framework 
 
 
 
-https://github.com/user-attachments/assets/84f92caf-78eb-4319-94bf-9096d83c5c4d
 
 
 
+
+https://github.com/user-attachments/assets/97740485-7ca3-42fa-b416-48b6e6b75f21
 
 
 
